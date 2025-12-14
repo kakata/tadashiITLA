@@ -1,0 +1,106 @@
+.statCard {
+    background-color: var(--background-paper);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.statHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.statValue {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.statTrend {
+    font-size: 0.8rem;
+    color: var(--color-accent);
+    /* Or green for positive */
+}
+
+.recentExams {
+    margin-top: var(--spacing-lg);
+}
+
+.sectionTitle {
+    font-size: 1.2rem;
+    margin-bottom: var(--spacing-md);
+    color: var(--text-primary);
+}
+
+.examList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.examItem {
+    background-color: var(--background-paper);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+.examItem:hover {
+    transform: translateY(-2px);
+}
+
+.examInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.examTitle {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.examSubject {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.examMeta {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.examDate {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.examScore {
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.pass {
+    color: #2e7d32;
+    /* Green */
+}
+
+.fail {
+    color: var(--color-accent);
+}
+
+.emptyState {
+    color: var(--text-secondary);
+    font-style: italic;
+}
